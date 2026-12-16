@@ -1,0 +1,20 @@
+*.zip
+*.pyz
+*.csv
+*.env
+__pycache__/
+lldp-*/
+cabos-*/
+coleta/
+resultado/
+
+
+# Certificados, chaves e relatorios locais
+*.pem
+*.cer
+*.crt
+*.key
+*.pfx
+*.p12
+.env.*
+auditoria/
